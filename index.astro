@@ -1,0 +1,22 @@
+---
+import CVInteractive from "../components/CVInteractive.jsx";
+import "../styles/main.css";
+const title = "Isabella Bustamante — CV Interactivo";
+const description = "Digital Content & Sustainability Analyst. CV interactivo para IKEA.";
+---
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.ico" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+  </head>
+  <body>
+    <CVInteractive client:load />
+  </body>
+</html>
